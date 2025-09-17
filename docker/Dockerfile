@@ -44,8 +44,11 @@ RUN apt-get update && DEBIAN_FRONTEND=noninteractive \
     tzdata \
     procps \
     xz-utils \
+    gpg \
+    gpg-agent \
     && rm -rf /var/lib/apt/lists/* \
     && update-ca-certificates \
+    && update-smart-drivedb \
     && case ${TARGETARCH} in \
            "amd64")  S6_ARCH=x86_64  ;; \
            "arm64")  S6_ARCH=aarch64  ;; \
