@@ -24,7 +24,7 @@
         "@angular/cdk": "v13-lts",
         "@angular/common": "v13-lts",
         "@angular/compiler": "v13-lts",
-        "@angular/core": "v13-lts",
+        "@angular/core": "v20-lts",
         "@angular/forms": "v13-lts",
         "@angular/material": "v13-lts",
         "@angular/material-moment-adapter": "v13-lts",
